@@ -1,6 +1,6 @@
 # Schema Synchronization
 
-The TypeScript types in this SDK are generated from the Solr schemas in the [BV-BRC-Solr](https://github.com/BV-BRC/BV-BRC-Solr) repository.
+The TypeScript types are generated from the Solr schemas in the [BV-BRC-Solr](https://github.com/BV-BRC/BV-BRC-Solr) repository.
 
 When schemas change upstream, the types must be regenerated. Below is the current development approach as well as two potentional strategies for maintaining this connection.
 
