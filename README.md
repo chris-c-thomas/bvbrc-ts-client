@@ -110,15 +110,6 @@ npm test
 
 # Type check
 npm run typecheck
-
-# Biome Format
-npm run format
-
-# Biome Lint
-npm run lint
-
-# Biome Check
-npm run check
 ```
 
 ## Project Structure
