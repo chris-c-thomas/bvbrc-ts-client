@@ -1,0 +1,54 @@
+{
+	"name": "bvbrc-ts-client",
+	"version": "1.0.0",
+	"description": "TypeScript Client for the BV-BRC Data API",
+	"type": "module",
+	"main": "./dist/index.js",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"import": "./dist/index.js",
+			"types": "./dist/index.d.ts"
+		},
+		"./types": {
+			"import": "./dist/types/index.js",
+			"types": "./dist/types/index.d.ts"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsup",
+		"dev": "tsup --watch",
+		"generate-types": "tsx scripts/generate-types.ts",
+		"lint": "biome lint .",
+		"format": "biome format . --write",
+		"check": "biome check . --write",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"typecheck": "tsc --noEmit",
+		"prepublishOnly": "npm run generate-types && npm run build"
+	},
+	"keywords": [
+		"bvbrc",
+		"api",
+		"typescript",
+		"bioinformatics",
+		"sdk"
+	],
+	"author": "Chris Thomas",
+	"license": "MIT",
+	"engines": {
+		"node": ">=18.0.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.3.12",
+		"@types/node": "^20.10.0",
+		"tsup": "^8.0.0",
+		"tsx": "^4.7.0",
+		"typescript": "^5.3.0",
+		"vitest": "^1.1.0"
+	}
+}
