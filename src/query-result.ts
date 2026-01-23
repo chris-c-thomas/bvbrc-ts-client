@@ -58,9 +58,9 @@ export class QueryResult<T> {
 		const match = header.match(/^items\s+(\d+)-(\d+)\/(\d+|\*)$/);
 		if (!match) return null;
 
-		const start = parseInt(match[1]!, 10);
-		const end = parseInt(match[2]!, 10);
-		const totalStr = match[3]!;
+		const start = parseInt(match[1] ?? "0", 10);
+		const end = parseInt(match[2] ?? "0", 10);
+		const totalStr = match[3] ?? "*";
 		const total = totalStr === "*" ? -1 : parseInt(totalStr, 10);
 
 		return { start, end, total };
