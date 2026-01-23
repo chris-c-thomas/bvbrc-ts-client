@@ -1,6 +1,6 @@
 # BV-BRC TypeScript Client
 
-A modern, strictly-typed TypeScript SDK for the [BV-BRC](https://www.bv-brc.org/) Data API.
+A modern, strictly-typed TypeScript Client for the [BV-BRC](https://www.bv-brc.org/) Data API.
 
 ## Table of Contents
 
