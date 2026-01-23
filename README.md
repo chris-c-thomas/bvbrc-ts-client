@@ -80,14 +80,14 @@ const genomes = await client.queryGenomes(query);
 
 Documentation is available in the `docs/` directory:
 
-- **[Getting Started](docs/getting-started.md)**
-- **[API Reference](docs/api-reference.md)**
-- **[RQL Query Builder](docs/rql-builder.md)**
-- **[Data Types Reference](docs/data-types.md)**
-- **[Examples](docs/examples.md)**
-- **[Error Handling](docs/error-handling.md)**
-- **[Authentication](docs/authentication.md)**
-- **[Schema Sync](docs/schema-sync.md)**
+- [Getting Started](docs/getting-started.md)
+- [API Reference](docs/api-reference.md)
+- [RQL Query Builder](docs/rql-builder.md)
+- [Data Types Reference](docs/data-types.md)
+- [Examples](docs/examples.md)
+- [Error Handling](docs/error-handling.md)
+- [Authentication](docs/authentication.md)
+- [Schema Sync](docs/schema-sync.md)
 
 ## Build
 
