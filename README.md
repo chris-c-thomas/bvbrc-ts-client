@@ -136,8 +136,5 @@ bvbrc-ts-client/
 
 ## Contributing
 
----
-
 ## License
 
----
